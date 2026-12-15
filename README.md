@@ -1,0 +1,1 @@
+Upload the contents of this folder to the root of a public GitHub repository. Enable Pages from main / root. Verify your custom domain in GitHub before configuring Porkbun DNS. Edit artworks.js to update artwork titles, dimensions (height × width), media, years and descriptions.
